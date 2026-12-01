@@ -293,6 +293,50 @@ footer {
     color: #4a3a3a;
 }
 
+.footer-sweetbox .footer-info {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 10px 0 !important;
+}
+
+.footer-sweetbox .footer-info li {
+    margin-bottom: 6px;
+}
+
+.footer-sweetbox .footer-redes {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.footer-sweetbox a.red-social,
+.footer-sweetbox a.red-social:visited {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none !important;
+    color: #ffffff !important;
+    font-weight: bold;
+    font-size: 14px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-sweetbox a.red-social:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.footer-sweetbox a.red-social.ig {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.footer-sweetbox a.red-social.ws {
+    background-color: #25d366;
+}
+
 
 /* ESTILO PARA TABLET */
 @media (max-width: 900px) {
