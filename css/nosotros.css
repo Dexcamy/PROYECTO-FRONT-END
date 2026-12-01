@@ -1,0 +1,283 @@
+/* CONFIGURACION GENERAL DE LA PAGINA */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f5;
+    color: #4a3a3a;
+    line-height: 1.6;
+}
+
+/* ESTAS SON LAS ANIMACIONES */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ESTA PARTE ES DEL ENCABEZADO */
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    animation: aparecer 1s ease;
+}
+
+/* ESTA PARTE ES DEL LOGO */
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f6d4d4;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ESTA ES LA PARTE DEL NOMBRE */
+header h1 {
+    color: #d47a8c;
+    font-size: 28px;
+}
+
+/* ESTA ES LA PARTE DEL MENU*/
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4a4a;
+    margin-left: 20px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d47a8c;
+    transform: translateY(-3px);
+}
+
+/*ESTA PARTE ES LA DE EL CARRITO*/
+.carrito {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    padding-right: 50px;
+    padding-top: 15px;
+    gap: 10px;
+    width: 100%; 
+    background-color: #fcebed;
+    animation: aparecer 1s ease;
+}
+
+.carrito-compras {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    background-color: #d47a8c; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carrito-compras:hover {
+    background-color: #b85f73;
+    transform: translateY(-3px);
+}
+
+.carrito-compras img {
+    width: 30px;               
+    height: auto;
+    border: 2px solid #fcebed;
+    border-radius: 50%;
+    padding: 2px;
+    display: block;
+}
+
+
+/* ESTE ES DEL ENCABEZADO  */
+.encabezado-nosotros {
+    text-align: center;
+    padding: 10px 8% 50px;
+    background-color: #fcebed;
+    animation: aparecer 1s ease;
+}
+
+.subtitulo {
+    color: #c96d82;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-nosotros h2 {
+    color: #493838;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    max-width: 750px;
+    margin: auto;
+    color: #6d5a5a;
+    font-size: 18px;
+}
+
+.mision-vision {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    animation: subir 1s ease;
+}
+ 
+/* ESTA ES LA PARTE DE LAS TARJETAS*/
+.tarjeta {
+    background-color: white;
+    width: 50%;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.4s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.14);
+}
+
+.tarjeta h3 {
+    color: #d47a8c;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    color: #6d5a5a;
+    font-size: 16px;
+}
+
+/* ESTA PARTE ES DEL PIE DE PAGINA*/
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #e9c6c6;
+    color: #4a3a3a;
+}
+
+/* ESTILO PARA LA TABLET */
+@media (max-width: 900px) {
+    .encabezado-nosotros h2 {
+        font-size: 38px;
+    }
+
+    .carrito {
+        padding-right: 30px;
+        gap: 8px;            
+    }
+    .mision-vision {
+        padding: 60px 5%;
+    }
+}
+
+/* ESTE ESTILO ES DEL CELULAR */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .carrito {
+        padding-right: 15px; 
+        padding-top: 10px; 
+        gap: 5px;
+    }
+
+    .carrito-compras {
+        padding: 8px; 
+    }
+
+    .carrito-compras img {
+        width: 24px; 
+        border-width: 1px; 
+    }
+    
+    .carrito + *, .texto-carrito { 
+        font-size: 14px; 
+    }
+
+    .encabezado-nosotros {
+        padding: 60px 5% 45px;
+    }
+
+    .encabezado-nosotros h2 {
+        font-size: 32px;
+    }
+
+    .descripcion {
+        font-size: 16px;
+    }
+
+    .mision-vision {
+        flex-direction: column;
+        align-items: center;
+        padding: 50px 5%;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 450px;
+    }
+}

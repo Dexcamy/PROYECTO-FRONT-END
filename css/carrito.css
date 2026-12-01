@@ -1,0 +1,350 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f5;
+    color: #4a3a3a;
+    line-height: 1.6;
+}
+
+/* ANIMACIONES */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ENCABEZADO Y LOGO */
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    animation: aparecer 1s ease;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f6d4d4;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+header h1 {
+    color: #d47a8c;
+    font-size: 28px;
+}
+
+/* NAVEGACIÓN */
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4a4a;
+    margin-left: 20px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d47a8c;
+    transform: translateY(-3px);
+}
+
+/* SECCIÓN SUPERIOR DE LA BARRA DEL CARRITO */
+.carrito {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    padding-right: 50px;
+    padding-top: 15px;
+    gap: 10px;
+    width: 100%;
+    background-color: #fcebed;
+    animation: aparecer 1s ease;
+}
+
+.carrito-compras {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    background-color: #d47a8c; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carrito-compras:hover {
+    background-color: #b85f73;
+    transform: translateY(-3px);
+}
+
+.carrito-compras img {
+    width: 30px;               
+    height: auto;
+    border: 2px solid #fcebed;
+    border-radius: 50%;
+    padding: 2px;
+    display: block;
+}
+
+/* TITULO DE LA PÁGINA */
+.encabezado-personaliza {
+    min-height: 100px;
+    text-align: center;
+    padding: 10px 8% 50px;
+    background-color: #fcebed;
+    animation: aparecer 1s ease;
+}
+
+.encabezado-personaliza p {
+    color: #c96d82;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-personaliza h2 {
+    color: #493838;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.encabezado-personaliza span {
+    color: #6d5a5a;
+    font-size: 17px;
+}
+
+/* CONTENEDOR PRINCIPAL DEL CARRITO */
+.constructor {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    animation: subir 1s ease;
+}
+
+.resultado {
+    background-color: white;
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ESTILOS DE LOS PRODUCTOS INSERTADOS POR JAVASCRIPT */
+.carrito-vacio {
+    padding: 40px 20px;
+    color: #6d5a5a;
+    font-size: 18px;
+}
+
+.tarjeta-carrito {
+    background-color: #fff8f5;
+    border: 2px solid #f1d6d6;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.encabezado-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px dashed #f1d6d6;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.encabezado-tarjeta h3 {
+    color: #d47a8c;
+    font-size: 20px;
+}
+
+.btn-eliminar {
+    background-color: #c96d82;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-eliminar:hover {
+    background-color: #b85f73;
+    transform: scale(1.05);
+}
+
+.lista-detalles {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.lista-detalles li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    color: #5d4a4a;
+    font-size: 15px;
+}
+
+.mensaje-pedido {
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: #6d5a5a;
+    font-size: 14px;
+    margin-bottom: 15px;
+    border-left: 4px solid #d47a8c;
+}
+
+.subtotal-caja {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: #493838;
+    padding-top: 8px;
+    border-top: 1px solid #f1d6d6;
+}
+
+/* BLOQUE DE TOTAL Y FINALIZAR COMPRA */
+.resumen-total {
+    background-color: #fcebed;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 20px;
+    border: 2px solid #d47a8c;
+}
+
+.resumen-total h3 {
+    color: #493838;
+    font-size: 18px;
+}
+
+.resumen-total h2 {
+    color: #d47a8c;
+    font-size: 36px;
+    margin: 10px 0 20px;
+}
+
+.btn-comprar {
+    background-color: #d47a8c;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.10);
+    width: 100%;
+    max-width: 300px;
+}
+
+.btn-comprar:hover {
+    background-color: #b85f73;
+    transform: scale(1.05);
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #e9c6c6;
+    color: #4a3a3a;
+    box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* RESPONSIVO TABLET Y CELULAR */
+@media (max-width: 900px) {
+    .encabezado-personaliza h2 {
+        font-size: 38px;
+    }
+    .carrito {
+        padding-right: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+    nav {
+        width: 100%;
+    }
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+    .carrito {
+        padding-right: 15px;
+        padding-top: 10px;
+    }
+    .encabezado-personaliza h2 {
+        font-size: 32px;
+    }
+    .constructor {
+        margin-top: 35px;
+        padding: 0 15px;
+    }
+    .resultado {
+        padding: 20px 15px;
+    }
+    .btn-comprar {
+        max-width: 100%;
+    }
+}

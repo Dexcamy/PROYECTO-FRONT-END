@@ -1,0 +1,366 @@
+
+/*CONFIGURACION GENERAL DE LA PAGINA*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f5;
+    color: #4a3a3a;
+    line-height: 1.6;
+}
+
+/* ANIMACIONES */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ENCABEZADO */
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    animation: aparecer 1s ease;
+}
+
+/* ESTA PARTE ES DEL LOGO */
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: lab(87.96% 11.47 4.23);
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NOMBRE */
+header h1 {
+    color: #d47a8c;
+    font-size: 28px;
+}
+
+/* ESTA PARTE ES DEL MENU */
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4a4a;
+    margin-left: 20px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d47a8c;
+    transform: translateY(-3px);
+}
+
+nav .activo {
+    color: #d47a8c;
+    font-weight: bold;
+}
+
+/*ESTA PARTE ES LA DE EL CARRITO*/
+.carrito {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    padding-right: 50px;
+    padding-top: 15px;
+    gap: 10px;
+    width: 100%;
+    background-color: #fcebed; 
+    animation: aparecer 1s ease;
+}
+
+.carrito-compras {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    background-color: #d47a8c; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carrito-compras:hover {
+    background-color: #b85f73;
+    transform: translateY(-3px);
+}
+
+.carrito-compras img {
+    width: 30px;               
+    height: auto;
+    border: 2px solid #fcebed;
+    border-radius: 50%;
+    padding: 2px;
+    display: block;
+}
+
+
+/* PARTE DE CONTACTO  */
+.encabezado-contacto {
+    min-height: 100px;
+    text-align: center;
+    padding: 10px 8% 50px;
+    background-color: #fcebed;
+    animation: aparecer 1s ease;
+}
+
+.subtitulo {
+    color: #c96d82;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.encabezado-contacto h2 {
+    color: #493838;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.encabezado-contacto p:last-child {
+    max-width: 700px;
+    margin: auto;
+    color: #6d5a5a;
+    font-size: 17px;
+}
+
+/* ESTA PARTE ES DE CONTACTO  */
+.seccion-contacto {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 5%;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    animation: subir 1s ease;
+}
+
+/* ESTA PARTE ES DEL FORMULARIO*/
+.formulario-contenedor {
+    background-color: white;
+    width: 60%;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.formulario-contenedor h3 {
+    color: #d47a8c;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #5d4a4a;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #e2caca;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #d47a8c;
+
+    box-shadow: 0 0 8px rgba(212, 122, 140, 0.20);
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* BOTON PARA ENVIAR*/
+form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background-color: #d47a8c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.10);
+}
+
+form button:hover {
+    background-color: #b85f73;
+    transform: translateY(-3px);
+}
+
+/* INFORMACION DE CONTACTO */
+.informacion-contacto {
+    width: 40%;
+    background-color: #fcebed;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.informacion-contacto h3 {
+    color: #493838;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.dato-contacto {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e7c9cd;
+}
+
+.dato-contacto:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.dato-contacto h4 {
+    color: #d47a8c;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.dato-contacto p {
+    color: #6d5a5a;
+    font-size: 15px;
+}
+
+
+/* ESTE ES EL PIE DE PAGINA */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #e9c6c6;
+    color: #4a3a3a;
+}
+
+
+/* ESTILO PARA TABLET */
+@media (max-width: 900px) {
+    .encabezado-contacto h2 {
+        font-size: 38px;
+    }
+
+    .carrito {
+        padding-right: 30px;
+        gap: 8px;            
+    }
+
+    .seccion-contacto {
+        padding: 60px 5%;
+    }
+}
+
+/* ESTILO PARA CELULAR*/
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .carrito {
+        padding-right: 15px; 
+        padding-top: 10px; 
+        gap: 5px;
+    }
+
+    .carrito-compras {
+        padding: 8px; 
+    }
+
+    .carrito-compras img {
+        width: 24px; 
+        border-width: 1px; 
+    }
+    
+    .carrito + *, .texto-carrito { 
+        font-size: 14px; 
+    }
+
+    .encabezado-contacto {
+        padding: 60px 5% 40px;
+    }
+
+    .encabezado-contacto h2 {
+        font-size: 32px;
+    }
+
+    .seccion-contacto {
+        flex-direction: column;
+
+        padding: 50px 5%;
+    }
+
+    .formulario-contenedor,
+    .informacion-contacto {
+        width: 100%;
+    }
+}

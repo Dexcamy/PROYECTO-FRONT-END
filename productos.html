@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SweetBox</title>
+    <link rel="stylesheet" href="css/productos.css">
+    <script src="jvsc/js.js"></script>
+</head>
+
+<body>
+
+    <!-- AQUI EMPIEZA EL ENCABEZADO -->
+    <header>
+        <div class="logo">
+            <img src="imagenes/logo.jpg" alt="Logo de SweetBox">
+        </div>
+        <h1>SweetBox</h1>
+
+        <!-- ESTE ES EL MENU DE NAVEGACION -->
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+        <!--ESTA PARTE ES LA DE EL CARRITO-->
+        <section id="carrito" class="carrito">
+    
+            <div class="carrito-compras">
+                <a href="carrito.html" class="button">
+                    <img src="imagenes/carrito.png" alt="carrito">
+    
+                </a>
+            </div>
+
+        </section>
+
+    <main>
+
+        <!-- AQUI EMPIEZA EL INICIO-->
+        <section id="inicio" class="inicio">
+            <div class="texto-inicio">
+                <p class="bienvenida">
+                    BIENVENIDO A SWEETBOX
+                </p>
+                <h2>
+                    Endulza cada momento
+                </h2>
+                <p>
+                    Creamos cajas de dulces personalizadas
+                    para convertir pequeños detalles en
+                    momentos especiales.
+                </p>
+
+                <!-- ESTE BOTON TE LLEVA A PERSONALIZA-->
+                <a href="personaliza.html" class="boton">
+                Arma tu SweetBox
+                </a>
+            </div>
+
+            <!-- AQUI VA A IR OTRA IMAGEN -->
+            <div class="imagen-inicio">
+                <div class="espacio-imagen">
+                    <img src="imagenes/prod.jpeg" alt="imagen">
+                </div>
+            </div>
+        </section>
+
+        <section class="presentacion">
+            <h2>
+                Un detalle hecho para ti
+            </h2>
+            <p>
+                En SweetBox puedes elegir tus dulces favoritos
+                y crear una caja especial para cada ocasión.
+            </p>
+        </section>
+
+        <!-- ESTA ES LA SECCION DE LOS PRODUCTOS -->
+        <section id="productos" class="productos">
+            <div class="titulo-productos">
+                <p>
+                    CONOCE NUESTROS PRODUCTOS
+                </p>
+                <h2>
+                    Elige tu SweetBox favorita
+                </h2>
+                <span>
+                    Tenemos diferentes opciones para endulzar
+                    tus momentos especiales.
+                </span>
+            </div>
+
+            <!-- ESTAS SON LAS TARGETAS CON LOS PRODUCTOS -->
+            <div class="contenedor-productos">
+                <!-- PRODUCTO 1 -->
+                <article class="tarjeta">
+                    <div class="imagen-producto">
+                        <img src="imagenes/box_mini.jpeg" alt="SweetBox Mini">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>SweetBox Mini</h3>
+                        <p>Una pequeña caja con una selección de dulces para compartir o regalar.</p>
+                        <span class="precio">S/ 15.00</span>
+                        <a href="carrito.html" class="boton-producto" data-nombre="SweetBox Mini" data-precio="15.00">Seleccionar</a>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 2 -->
+                <article class="tarjeta">
+                    <div class="imagen-producto">
+                        <img src="imagenes/box_classic.jpeg" alt="SweetBox Classic">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>SweetBox Classic</h3>
+                        <p>Una combinación de dulces variados para disfrutar en cualquier ocasión.</p>
+                        <span class="precio">S/ 25.00</span>
+                        <a href="carrito.html" class="boton-producto" data-nombre="SweetBox Classic" data-precio="25.00">Seleccionar</a>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 3 -->
+                <article class="tarjeta">
+                    <div class="imagen-producto">
+                        <img src="imagenes/box_premium.jpeg" alt="SweetBox Premium">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>SweetBox Premium</h3>
+                        <p>Una caja especial con una selección premium de nuestros mejores dulces.</p>
+                        <span class="precio">S/ 60.00</span>
+                        <a href="carrito.html" class="boton-producto" data-nombre="SweetBox Premium" data-precio="60.00">Seleccionar</a>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 4 -->
+                <article class="tarjeta">
+                    <div class="imagen-producto">
+                        <img src="imagenes/box_chocolovers.jpeg" alt="Box Chocolovers">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>Box Chocolovers</h3>
+                        <p>Una caja especial para los amantes del chocolate y los sabores intensos.</p>
+                        <span class="precio">S/ 40.00</span>
+                        <a href="carrito.html" class="boton-producto" data-nombre="Box Chocolovers" data-precio="40.00">Seleccionar</a>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 5 -->
+                <article class="tarjeta">
+                    <div class="imagen-producto">
+                        <img src="imagenes/box_gomitas.jpeg" alt="Box Gomitas">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>Box Gomitas</h3>
+                        <p>Una divertida combinación de gomitas de diferentes formas y sabores.</p>
+                        <span class="precio">S/ 35.00</span>
+                        <a href="carrito.html" class="boton-producto" data-nombre="Box Gomitas" data-precio="35.00">Seleccionar</a>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 6 -->
+                <article class="tarjeta">
+                    <div class="imagen-producto">
+                        <img src="imagenes/box_especial.jpeg" alt="Box Especial">
+                    </div>
+                    <div class="contenido-tarjeta">
+                        <h3>Box Especial</h3>
+                        <p>Una caja personalizada para celebrar momentos realmente especiales.</p>
+                        <span class="precio">S/ 45.00</span>
+                        <a href="carrito.html" class="boton-producto" data-nombre="Box Especial" data-precio="45.00">Seleccionar</a>
+                    </div>
+                </article>
+            </div>         
+        </section>
+    </main>
+
+    <!-- ESTE EL EL PIE DE LA PAGINA -->
+    <footer>
+        <p>
+            SweetBox
+        </p>
+
+    </footer>
+</body>
+
+</html>

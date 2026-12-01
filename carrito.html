@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - SweetBox</title>
+    <link rel="stylesheet" href="css/carrito.css">
+    <script src="jvsc/script.js"></script>
+    <script src="jvsc/js.js"></script>
+</head>
+
+<body>
+
+    <!-- CABECERA PRINCIPAL -->
+    <header>
+        <div class="logo">
+            <img src="imagenes/logo.jpg" alt="Logo de SweetBox">
+        </div>
+        <h1>SweetBox</h1>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- SECCIÓN DEL BOTÓN DE NAVEGACIÓN AL CARRITO -->
+        <section id="carrito" class="carrito">
+            <div class="carrito-compras">
+                <a href="carrito.html" class="button">
+                    <img src="imagenes/carrito.png" alt="carrito">
+                </a>
+            </div>
+        </section>
+
+        <!-- ENCABEZADO DE LA SECCIÓN DEL CARRITO -->
+        <section class="encabezado-personaliza">
+            <p>TU SELECCIÓN</p>
+            <h2>Carrito de Compras</h2>
+            <span>Revisa los productos que has añadido a tu pedido.</span>
+        </section>
+
+        <!-- CONTENEDOR DONDE JAVASCRIPT INSERTA LOS PRODUCTOS -->
+        <section class="constructor">
+            <div class="resultado">
+                <!-- AQUÍ EL JAVASCRIPT INSERTARÁ LAS CAJAS DEL LOCALSTORAGE -->
+                <div id="listaCarrito"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>SweetBox</p>
+    </footer>
+
+</body>
+
+</html>

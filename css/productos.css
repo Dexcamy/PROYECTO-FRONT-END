@@ -1,0 +1,556 @@
+/* ESTO ES EL ESTILO GENERAL DE LA PAGINA */
+
+/* esto quita los márgenes y espacios predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcebed;
+    color: #4a3a3a;
+    line-height: 1.6;
+}
+
+/* ESTA PARTE ES DE LAS ANIMACIONES */
+/* los elementos aparecencon esto */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* los elementos suben lentamemte */
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* esto genera un movimiento suave que da la ilucion de flotar */
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* esto hace una aparición suave */
+@keyframes aparecerSuave {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* ESTA PARTE ES DEL ENCABEZADO */
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    animation: aparecer 1s ease;
+}
+
+/* ESTA PARTE ES DEL LOGO */
+.logo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: #f7d9d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ESTA PARTE ES EL NOMBRE DEL EMPRENDIMIENTO */
+header h1 {
+    color: #d47a8c;
+    font-size: 28px;
+    animation: aparecer 1.2s ease;
+}
+
+/* ESTA PARTE ES DEL MENU */
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4a4a;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #d47a8c;
+    transform: translateY(-3px);
+}
+
+
+/*ESTA PARTE ES LA DE EL CARRITO*/
+.carrito {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    padding-right: 50px;
+    padding-top: 15px;
+    gap: 10px;
+    width: 100%;
+    background-color:#fcebed;
+    animation: aparecer 1s ease;
+}
+
+.carrito-compras {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;       
+    background-color: #d47a8c; 
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carrito-compras:hover {
+    background-color: #b85f73;
+    transform: translateY(-3px);
+}
+
+.carrito-compras img {
+    width: 30px;               
+    height: auto;
+    border: 2px solid #fcebed;
+    border-radius: 50%;
+    padding: 2px;
+    display: block;
+}
+
+/* ESTA ES LA PARTE DEL INICIO */
+.inicio {
+    min-height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8% 50px;
+    background-color: #fcebed;
+    gap: 50px;
+}
+
+/* ESTO ES DEL TEXTO DEL INICIO */
+.texto-inicio {
+    width: 50%;
+    animation: aparecer 1.2s ease;
+}
+
+.bienvenida {
+    color: #c96d82;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    animation: aparecer 1.2s ease;
+}
+
+
+.texto-inicio h2 {
+    font-size: 52px;
+    color: #493838;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    animation: aparecer 1.3s ease;
+}
+
+.texto-inicio p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    animation: aparecer 1.5s ease;
+}
+
+/* ESTE ES EL ESTILO DEL BOTON PRINCIPAL */
+.boton {
+    display: inline-block;
+    background-color: #d47a8c;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    animation: aparecer 1.7s ease;
+}
+
+.boton:hover {
+    background-color: #b85f73;
+    transform: scale(1.08);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ESTA PÁRTE ES DE LA IMAGEN PRINCIPAL*/
+.imagen-inicio {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    animation: subir 1.5s ease;
+}
+
+.espacio-imagen {
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background-color: #f6d4c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #8a6666;
+    animation: flotar 3s ease-in-out infinite;
+    transition: 0.4s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+    overflow: hidden;
+}
+
+.espacio-imagen:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* ESTA PARTE ES DE LA PRESENTACION */
+.presentacion {
+    text-align: center;
+    padding: 70px 10%;
+    background-color: #fff8f5;
+    animation: aparecerSuave 1.5s ease;
+}
+
+.presentacion h2 {
+    color: #d47a8c;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.presentacion p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ESTO ES DE LOS PRODUCTOS */
+.productos {
+    padding: 80px 8%;
+    background-color: #fff8f5;
+    text-align: center;
+}
+
+.titulo-productos {
+    margin-bottom: 50px;
+    animation: aparecer 1s ease;
+}
+
+
+.titulo-productos p {
+    color: #c96d82;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.titulo-productos h2 {
+    color: #493838;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.titulo-productos span {
+    color: #6d5a5a;
+    font-size: 17px;
+}
+
+
+/* ESTO ES DE LAR TARJETAS */
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.4s;
+    animation: subir 1s ease;
+    animation-fill-mode: both;
+    border: 1px solid #f2dddd;
+}
+
+.tarjeta:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ESTO ES LA ANIMACION DE LAR TARJETAS */
+
+.tarjeta:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.tarjeta:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.tarjeta:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.tarjeta:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.tarjeta:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.tarjeta:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+/* ESTO ES DE LAS IMAGENES DEL PRODUCTO */
+.imagen-producto {
+    width: 100%;
+    height: 220px;
+    background-color: #f6d4c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imagen-producto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.tarjeta:hover .imagen-producto img {
+
+    transform: scale(1.08);
+}
+
+/* ESTO ES PARA EL CONTENIDO DE LAS TARJETAS= */
+.contenido-tarjeta {
+    padding: 25px;
+}
+
+.contenido-tarjeta h3 {
+    color: #d47a8c;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.contenido-tarjeta p {
+    color: #6d5a5a;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.precio {
+    display: block;
+    color: #493838;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ESTO ES PARA LOS BOTONES DE LOS PRODUCTOS */
+.boton-producto {
+    display: inline-block;
+    background-color: #d47a8c;
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+}
+
+.boton-producto:hover {
+    background-color: #b85f73;
+    transform: scale(1.08);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.16);
+}
+
+/* ESTO ES DEL PIE DE PAGINA*/
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #e9c6c6;
+    color: #4a3a3a;
+    box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ESTO ES PARA QUE SE ADAPTE A TABLETS*/
+@media (max-width: 900px) {
+    .contenedor-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .carrito {
+        padding-right: 30px;
+        gap: 8px;            
+    }
+
+    .texto-inicio h2 {
+        font-size: 42px;
+    }
+
+    .espacio-imagen {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+/* PARA QUE SE ADAPTE A CELULARES */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    nav {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .carrito {
+        padding-right: 15px; 
+        padding-top: 10px; 
+        gap: 5px;
+    }
+
+    .carrito-compras {
+        padding: 8px; 
+    }
+
+    .carrito-compras img {
+        width: 24px; 
+        border-width: 1px; 
+    }
+    
+    .carrito + *, .texto-carrito { 
+        font-size: 14px; 
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 5%;
+    }
+
+    .texto-inicio {
+        width: 100%;
+    }
+
+    .texto-inicio h2 {
+        font-size: 38px;
+    }
+
+    .texto-inicio p {
+        font-size: 16px;
+    }
+
+    .imagen-inicio {
+        width: 100%;
+    }
+
+
+    .espacio-imagen {
+        width: 250px;
+        height: 250px;
+    }
+
+    .productos {
+        padding: 60px 5%;
+    }
+
+    .titulo-productos h2 {
+        font-size: 30px;
+    }
+
+
+    .contenedor-productos {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+    .tarjeta:hover {
+        transform: translateY(-6px);
+    }
+
+    .boton:hover {
+
+        transform: scale(1.04);
+    }
+}

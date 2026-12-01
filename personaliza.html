@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personaliza tu SweetBox</title>
+    <link rel="stylesheet" href="css/personaliza.css">
+    <script src="jvsc/script.js"></script>
+    <script src="jvsc/js.js"> </script>
+
+</head>
+
+<body>
+
+    <!-- ESTE ES EL ENCABESADO -->
+    <header>
+        <div class="logo">
+            <img src="imagenes/logo.jpg" alt="Logo de SweetBox">
+        </div>
+        <h1>SweetBox</h1>
+
+        <!-- ESTE ES EL MENU -->
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a> 
+        </nav>
+    </header>
+
+        <!--ESTA PARTE ES LA DE EL CARRITO-->
+        <section id="carrito" class="carrito">
+    
+            <div class="carrito-compras">
+                <a href="carrito.html" class="button">
+                    <img src="imagenes/carrito.png" alt="carrito">
+    
+                </a>
+            </div>
+
+        </section>
+
+    <!-- AQUI EMPIEZA EL CONTENIDO -->
+    <main>
+        <section class="encabezado-personaliza">
+            <p>CREA ALGO ESPECIAL</p>
+            <h2>
+                Arma tu SweetBox
+            </h2>
+            <span>
+                Crea una caja única eligiendo
+                tus opciones favoritas.
+            </span>
+        </section>
+
+        <!-- AQUI EMPEZAMOS CON EL FORMULARIO -->
+        <section class="constructor">
+            <!-- PASO 1 -->
+            <div class="paso">
+                <div class="numero">
+                    1
+                </div>
+                <div class="contenido">
+                    <h3>
+                        Elige el tamaño
+                    </h3>
+                    <p>
+                        Selecciona el tamaño de tu caja.
+                    </p>
+                    <div class="opciones">
+                        <label>
+                            <input
+                                type="radio"
+                                name="tamano"
+                            >
+                            <span id="Mini" data-precios="10">
+                                Mini
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="tamano"
+                            >
+                            <span id="Clasico" data-precios="20">
+                                Clasico
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="tamano"
+                            >
+                            <span id="especial" data-precios="30">
+                                Especial
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="tamano"
+                            >
+                            <span id="premium" data-precios="50">
+                                Premium
+                            </span>
+
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASO 2 -->
+            <div class="paso">
+                <div class="numero">
+                    2
+                </div>
+                <div class="contenido">
+                    <h3>
+                        Elige tus dulces
+                    </h3>
+                    <p>
+                        Puedes seleccionar varios.
+                    </p>
+                    <div class="opciones">
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="dulces"
+                            >
+                            <span id="chocolate" data-precios="5">
+                                Chocolates
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="dulces"
+                            >
+                            <span id="Gomitas" data-precios="10">
+                                Gomitas
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="dulces"
+                            >
+                            <span id="Caramelos" data-precios="5">
+                                Caramelos
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="dulces"
+                            >
+                            <span id="Galletas" data-precios="10">
+                                Galletas
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="dulces"
+                            >
+                            <span id="Brownies" data-precios="15">
+                                Brownies
+                            </span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASO 3 -->
+            <div class="paso">
+                <div class="numero">
+                    3
+                </div>
+                <div class="contenido">
+                    <h3>
+                        Elige la decoración
+                    </h3>
+                    <p>
+                        Selecciona el estilo de tu caja.
+                    </p>
+                    <div class="opciones">
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Cumpleaños" data-precios="60">
+                                Cumpleaños
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Flores Amarillas" data-precios="40">
+                                Flores Amarillas
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Aniversario" data-precios="250">
+                                Aniversario
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Hot Wheels" data-precios="46">
+                                Hot Wheels
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Amistad" data-precios="25">
+                                Amistad
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Corporativo" data-precios="100">
+                                Corporativo
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Graduación" data-precios="150">
+                                Graduación
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="decoracion"
+                            >
+                            <span id="Personalizada" data-precios="200">
+                                Personalizada
+                            </span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASO 4 -->
+            <div class="paso">
+                <div class="numero">
+                    4
+                </div>
+                <div class="contenido">
+                    <h3>
+                        Añade un Extra
+                    </h3>
+                    <p>
+                        Puedes elegir mas de uno.
+                    </p>
+                    <div class="opciones">
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="extras"
+                            >
+                            <span id="Torta" data-precios="100">
+                                Torta
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="extras"
+                            >
+                            <span id="Serenata" data-precios="300">
+                                Serenata
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="extras"
+                            >
+                            <span id="Peluche" data-precios="50">
+                                Peluche
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="checkbox"
+                                name="extras"
+                            >
+                            <span id="Arreglo Floral" data-precios="100">
+                                Arreglo Floral
+                            </span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PASO 5 -->
+            <div class="paso">
+                <div class="numero">
+                    5
+                </div>
+                <div class="contenido">
+                    <h3>
+                        Escribe un mensaje
+                    </h3>
+                    <p>
+                        Agrega un mensaje especial para tu caja.
+                    </p>
+                    <textarea
+                        placeholder="Escribe tu mensaje aquí..."
+                    ></textarea>
+                </div>
+            </div>
+            
+            <!--PASO 6-->
+            <div class="paso">
+                <div class="numero">
+                    6
+                </div>
+                <div class="contenido">
+                    <h3>
+                        Elige el  tipo de entrega
+                    </h3>
+                    <p>
+                        Selecciona lo que mas se acomode a tí.
+                    </p>
+                    <div class="opciones">
+                        <label>
+                            <input
+                                type="radio"
+                                name="entrega"
+                            >
+                            <span id="domicilio" data-precios="20">
+                                A domicilio
+                            </span>
+                        </label>
+                        <label>
+                            <input
+                                type="radio"
+                                name="entrega"
+                            >
+                            <span id="RetiroTienda" data-precios="0">
+                                Retiro en Tienda
+                            </span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ESTA ES LA PARTE PARA CALCULAR EL PRECIO -->
+            <div class="resultado">
+                <br>
+                <h3>
+                    ¿Lista para crear tu SweetBox?
+                </h3>
+                <br>
+                <p>
+                    En la siguiente versión podremos
+                    calcular automáticamente el precio.
+                </p>
+                <button type="button"  id="calcularPrecio">
+                    Calcular precio
+                </button>
+
+                <!-- AQUI APARECERA EL RESULTADO -->
+                <div id="cotizacionResultado"></div>
+            </div>
+
+            <div>
+                <button type="button" id="añadir" style="display: none;">
+                    Añadir al Carrito
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ESTA ES EL PIE DE LA PAGINA -->
+    <footer>
+        <p>
+            SweetBox
+        </p>
+
+    </footer>
+</body>
+
+</html>

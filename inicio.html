@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetBox</title>
+    <link rel="stylesheet" href="css/inicio.css">
+    <script src="jvsc/script.js"></script>
+</head>
+
+<body>
+
+    <!-- AQUI COMIENZA LA CABECERA-->
+    <header>
+        <div class="logo">
+            <img src="imagenes/logo.jpg" alt="Logo de SweetBox">
+        </div>
+        <h1>SweetBox</h1>
+
+        <!-- ESTE ES EL MENU DE NAVEGACION-->
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="personaliza.html">Personaliza</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!--ESTA PARTE ES LA DE EL CARRITO-->
+        <section id="carrito" class="carrito">
+    
+            <div class="carrito-compras">
+                <a href="carrito.html" class="button">
+                    <img src="imagenes/carrito.png" alt="carrito">
+    
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- ESTA ES LA SECCION DEL INICIO -->
+        <section id="inicio" class="inicio">
+            <div class="texto-inicio">
+                <p class="bienvenida">BIENVENIDO A SWEETBOX</p>
+                <h2>Endulza cada momento</h2>
+                <p>
+                    Creamos cajas de dulces personalizadas
+                    para convertir pequeños detalles en
+                    momentos especiales.
+                </p>
+                
+                <!-- ESTE ES EL BOTON QUE TE LLEVA A PERSONALIZA-->
+                <a href="personaliza.html" class="boton">
+                Arma tu SweetBox
+                </a>
+            </div>
+
+            <!-- ESTE ES UN ESPACIO PARA LA IMAGEN PRINCIPAL -->
+            <div class="imagen-inicio">
+                <div class="espacio-imagen">
+                    <img src="imagenes/in.jpeg" alt="imagen">
+                </div>
+            </div>
+        </section>
+
+        <section class="presentacion">
+            <h2>Un detalle hecho para ti</h2>
+            <p>
+                En SweetBox puedes elegir tus dulces favoritos
+                y crear una caja especial para cada ocasión.
+            </p>
+        </section>
+
+        <!-- AQUI ESTA LA GALERIA-->
+        <section id="galeria" class="galeria">
+            <div class="encabezado-galeria">
+                <p class="subtitulo-galeria">
+                    CONOCE NUESTRO TRABAJO
+                </p>
+                <h2>Nuestra galeria</h2>
+                <p>
+                    Descubre algunas de las cajas preparadas
+                    por SweetBox.
+                </p>
+            </div>
+
+
+            <!-- GALERIA TIPO CARRUCEL-->
+            <div class="carrusel">
+
+                <button class="boton-carrusel izquierda">
+                    &#10094; <!-- esto es para que se vea la flechita de la izquierda -->
+                </button>
+
+                <!-- AQUI VAN LAS IMAGENES -->
+                <div class="contenedor-imagenes">
+                    <div class="imagen-galeria">
+                        <img src="imagenes/g1.jpeg" alt="1">
+                    </div>
+                    <div class="imagen-galeria">
+                        <img src="imagenes/g2.jpeg" alt="2">
+                    </div>
+                    <div class="imagen-galeria">
+                        <img src="imagenes/g3.jpeg" alt="3">
+                    </div>
+                    <div class="imagen-galeria">
+                        <img src="imagenes/g4.jpeg" alt="4">
+                    </div>
+                    <div class="imagen-galeria">
+                        <img src="imagenes/g5.jpeg" alt="5">
+                    </div>
+                    <div class="imagen-galeria">
+                        <img src="imagenes/g6.jpeg" alt="6">
+                    </div>
+                </div>
+
+                <button class="boton-carrusel derecha">
+                    &#10095; <!-- esto muestra otra flechita pero para la derecha-->
+                </button>
+            </div>
+
+
+            <!-- ESTOS SON LOS INDICADORES DEL CARRUCEL -->
+            <div class="indicadores">
+                <span class="indicador activo"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+                <!-- los span son los puntitos que se ven debajo del carrucel-->
+            </div>
+        </section>
+    </main>
+
+    <!-- ESTE ES EL PIE DE LA PAGINA -->
+    <footer>
+
+        <p>SweetBox</p>
+
+    </footer>
+</body>
+
+</html>
