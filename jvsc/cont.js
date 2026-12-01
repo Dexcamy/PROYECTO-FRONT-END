@@ -9,12 +9,10 @@ document.addEventListener("DOMContentLoaded", () => {
     formContacto.addEventListener("submit", function (e) {
         e.preventDefault();
 
-        // Lee el carrito activo o el pedido recién finalizado desde js.js
         const carritoActivo = JSON.parse(localStorage.getItem("carritoSweetBox")) || [];
         const ultimoPedido = JSON.parse(localStorage.getItem("ultimoPedidoSweetBox")) || [];
         const pedidoParaMostrar = carritoActivo.length > 0 ? carritoActivo : ultimoPedido;
 
-        // Suma el total de cada caja agregada
         const sumaTotal = pedidoParaMostrar.reduce((acc, producto) => {
             return acc + (Number(producto.total) || 0);
         }, 0);
